@@ -121,12 +121,12 @@
 
   --sidebar: oklch(0.97 0.02 255);
   --sidebar-foreground: oklch(0.28 0.08 255);
-  --sidebar-primary: oklch(0.38 0.12 255);
+  --sidebar-primary: oklch(33.703% 0.10823 254.904);
   --sidebar-primary-foreground: oklch(0.985 0 0);
   --sidebar-accent: oklch(0.92 0.04 255);
   --sidebar-accent-foreground: oklch(0.30 0.10 255);
   --sidebar-border: oklch(0.90 0.025 255);
-  --sidebar-ring: oklch(0.55 0.15 255);
+  --sidebar-ring: oklch(31.668% 0.10803 255.984);
 
   --background: oklch(1 0 0);
   --foreground: oklch(0.28 0.08 255);
@@ -142,7 +142,7 @@
   --popover: oklch(0.23 0.04 255);
   --popover-foreground: oklch(0.96 0.02 255);
 
-  --primary: oklch(35.656% 0.1294 258.473);
+  --primary: oklch(43.368% 0.13893 257.357);
   --primary-foreground: oklch(0.15 0.04 255);
 
   --secondary: oklch(0.28 0.04 255);
@@ -165,7 +165,7 @@
   --sidebar-accent: oklch(0.32 0.05 255);
   --sidebar-accent-foreground: oklch(0.96 0.02 255);
   --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(33.2% 0.1087 256.453);
+  --sidebar-ring: oklch(31.893% 0.11042 257.058);
 }
 
 @layer base {
@@ -178,4 +178,15 @@
   html {
     @apply font-sans;
   }
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body > main,
+.isi-halaman {
+  flex: 1;
 }

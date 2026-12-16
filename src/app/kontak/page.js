@@ -9,8 +9,7 @@ export const metadata = {
 export default function Kontak() {
   return (
     <main className="mx-auto w-full max-w-5xl px-4 py-10">
-      <h1 className="text-3xl font-bold text-primary md:text-4xl">
-        Kontak
+      <h1 className="text-3xl font-bold text-primary md:text-4xl"> Hubungi Saya
       </h1>
 
       <div className="mt-8 grid gap-6 md:grid-cols-3">
@@ -18,7 +17,7 @@ export default function Kontak() {
         {/* Formulir Kontak */}
         <Card className="md:col-span-2">
           <CardHeader>
-            <CardTitle>Hubungi Saya</CardTitle>
+            <CardTitle></CardTitle>
           </CardHeader>
 
           <CardContent>
