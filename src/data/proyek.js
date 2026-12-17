@@ -43,4 +43,19 @@ export const proyek = [
       "Mengatur warna dan border tabel",
     ],
   },
+
+   {
+    slug: "Buku-Tamu Digital",
+    judul: "Buku Tamu Digital",
+    kategori: "Next.js",
+    minggu: "Minggu 15",
+    gambar: "Buku-Tamu Digital.png",
+    deskripsi:
+      "Pengunjung menulis pesan yang langsung tersimpan di Supabase dan tampil tanpa memuat ulang.",
+    fitur: [
+       "Mengisi nama dan pesan lewat form",
+    "Menyimpan pesan ke database Supabase",
+    "Menampilkan pesan terbaru tanpa memuat ulang halaman",
+    ],
+  },
 ];

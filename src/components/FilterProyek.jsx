@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -10,6 +9,7 @@ const daftarKategori = [
   "HTML",
   "CSS",
   "JavaScript",
+  "Next.js",
 ];
 
 export default function FilterProyek({ proyek }) {

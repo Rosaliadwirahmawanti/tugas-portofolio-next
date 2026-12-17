@@ -6,11 +6,12 @@ import { Card, CardDescription, CardHeader, CardTitle } from
 
 
 export default function ProyekCard({ proyek }) {
+  console.log(proyek.judul, JSON.stringify(proyek.gambar));
   return (
     <Link href={`/proyek/${proyek.slug}`} className="block roundedxl hover:shadow-md">
       <Card className="h-full">
         <Image
-          src={proyek.gambar}
+        src={"/" + String(proyek.gambar).trim().replace(/^\/+/, "")}
           alt={`Tangkapan layar ${proyek.judul}`}
           width={640}
           height={420}
