@@ -1,9 +1,10 @@
+
 import "./globals.css";
 import { Geist } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ThemeProvider } from "@/components/ThemeProvider";
-
+import { Toaster } from "@/components/ui/sonner";
 
 const geistSans = Geist({
   variable: "--font-sans",
@@ -16,10 +17,15 @@ export default function RootLayout({ children }) {
       <body className={geistSans.variable}>
         <ThemeProvider>
           <Navbar />
+
           {children}
+
           <Footer />
+
+          <Toaster position="top-center" />
         </ThemeProvider>
       </body>
     </html>
   );
 }
+
