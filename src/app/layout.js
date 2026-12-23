@@ -1,4 +1,3 @@
-
 import "./globals.css";
 import { Geist } from "next/font/google";
 import Navbar from "@/components/Navbar";
@@ -28,4 +27,3 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
-
